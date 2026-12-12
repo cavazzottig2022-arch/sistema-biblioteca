@@ -1,4 +1,4 @@
-class Usuarios {
+class Usuario {
 
     #id;
     #nome;
@@ -23,7 +23,7 @@ class Usuarios {
     };
 
     get email(){
-        return this.#senha;
+        return this.#email;
     };
 
     get senha(){
@@ -41,8 +41,8 @@ class Usuarios {
     };
 
     set senha(newSenha){
-        this.#password = newSenha;
+        this.#senha = newSenha;
     };
 };
 
-export default Usuarios;
+export default Usuario;

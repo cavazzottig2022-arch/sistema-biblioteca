@@ -1,4 +1,4 @@
-import User from "../models/User.js";
+import Usuario from "../models/Usuario.js";
 import userService from "../services/userService.js";
 
 const userController = {

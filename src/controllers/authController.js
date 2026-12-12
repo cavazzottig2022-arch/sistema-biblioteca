@@ -16,7 +16,7 @@ const authController = {
                 })
             }
 
-            const validPassword = await bcrypt.compare(password, userExists.password)
+            const validPassword = await bcrypt.compare(senha, userExists.senha)
 
             if(!validPassword){
                 return res.status(401).json({
@@ -28,7 +28,7 @@ const authController = {
                 {
                     id: userExists.id, 
                     email: userExists.email,
-                    name: userExists.name
+                    nome: userExists.nome
                 },
                 process.env.JWT_SECRET,
                 {

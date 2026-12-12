@@ -16,7 +16,7 @@ const userService = {
     criarUsuarios: async (usuario) => {
         try{
             const resultado = await userRepository.criar(
-                usuario.name, usuario.email, usuario.password
+                usuario.nome, usuario.email, usuario.senha
             )
             return resultado
         }
@@ -39,7 +39,7 @@ const userService = {
 
     atualizarUsuarios: async (usuario) => {
         try{
-            const resultado = await userRepository.atualizar(usuario.name, usuario.email, usuario.password, user.id)
+            const resultado = await userRepository.atualizar(usuario.nome, usuario.email, usuario.senha, usuario.id)
             return resultado
         }
         catch(error){
