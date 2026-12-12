@@ -14,7 +14,7 @@ CREATE TABLE editoras (
 CREATE TABLE livros (
 	id INT PRIMARY KEY AUTO_INCREMENT,
     titulo VARCHAR(100) NOT NULL,
-    ano_de_publicação VARCHAR(16) NOT NULL,
+    ano_de_publicacao VARCHAR(16) NOT NULL,
     isbn VARCHAR(15) NOT NULL,
     quantidade INT,
     id_autores INT,
