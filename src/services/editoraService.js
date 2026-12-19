@@ -1,7 +1,6 @@
 import editoraRepository from "../repositories/editoraRepository.js";
-import bcrypt from "bcrypt";
 
-const userService = {
+const editoraService = {
     recuperarEditora: async () => {
         try{
             const resultado = await editoraRepository.selecionar()
@@ -44,25 +43,9 @@ const userService = {
         }
         catch(error){
             console.log(error);
-                throw new Error("Erro ao atualizar usuário");
+                throw new Error("Erro ao atualizar editora");
         }
-    },
-
-    recuperarUsuariosPorEmail: async (email) => {
-        try{
-            const resultado = await userRepository.selecionarPorEmail(email);
-            return resultado;
-        }
-        catch(error){
-            console.error(error);
-            throw new Error("Erro ao recuperar usuário por email: " + error.message);
-        }
-    },
-
-    hashPassword: async (senha) => {
-        const hashedSenha = await bcrypt.hash(senha, 10);
-        return hashedSenha;
     }
-};
+}
 
 export default editoraService

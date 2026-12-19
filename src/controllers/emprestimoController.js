@@ -42,12 +42,15 @@ const emprestimoController = {
 
     deletar: async (req, res) => {
      
-            const {id} = req.params;
+        const {id} = req.params;
 
         try{
-            const resultado = await emprestimoService.deletarEmprestimo(id)
+            console.log(id);
+            
+            const resultado = await emprestimoService.deletarEmprestimo(id);
+
             res.status(200).json({
-                message: "Emprestimo deletado com sucesso"
+                message: "Emprestimo deletado com sucesso2"
             });
         }
         catch(error){

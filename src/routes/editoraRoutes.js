@@ -4,9 +4,9 @@ import authMiddleware from '../middlewares/authMiddleware.js';
 
 const editoraRoutes = Router();
 
-editoraRoutes.get('/', authMiddleware, userController.selecionar);
-editoraRoutes.post('/', userController.criar);
-editoraRoutes.delete('/:id', userController.deletar);
-editoraRoutes.put('/:id', userController.atualizar);
+editoraRoutes.get('/', editoraController.selecionar);
+editoraRoutes.post('/', editoraController.criar);
+editoraRoutes.delete('/:id', editoraController.deletar);
+editoraRoutes.put('/:id', editoraController.atualizar);
 
 export default editoraRoutes;

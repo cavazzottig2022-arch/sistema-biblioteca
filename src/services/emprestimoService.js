@@ -27,8 +27,12 @@ const emprestimoService = {
     },
 
     deletarEmprestimo: async (id) => {
+        console.log("senai");
+        
         try{
-            const resultado = await emprestimoRepository.deletar(id)
+            const resultado = await emprestimoRepository.deletar(id);
+            console.log(resultado);
+            
             return resultado
         }
         catch(error){
