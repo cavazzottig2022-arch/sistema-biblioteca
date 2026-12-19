@@ -1,4 +1,4 @@
-import Emprestimo from "../models/emprestimo.js";
+import Emprestimo from "../models/Emprestimo.js";
 import emprestimoService from "../services/emprestimoService.js";
 
 const emprestimoController = {
