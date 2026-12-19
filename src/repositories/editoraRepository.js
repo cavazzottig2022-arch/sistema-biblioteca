@@ -8,19 +8,19 @@ const editoraRepository = {
     },
 
     criar: async (nome, cnpj ) => {
-        const sql = `INSERT INTO usuarios (nome, cnpj) VALUES (?, ?);`
+        const sql = `INSERT INTO editoras (nome, cnpj) VALUES (?, ?);`
         const resultado = await pool.execute(sql, [nome, cnpj])
         return resultado
     },
 
     deletar: async (id) => {
-        const sql = `DELETE FROM usuarios WHERE id = ?;`
+        const sql = `DELETE FROM editoras WHERE id = ?;`
         const resultado = await pool.execute(sql, [id])
         return resultado
     },
 
     atualizar: async (nome, cnpj, id) => {
-        const sql = `UPDATE usuarios SET nome = ?, cnpj = ? WHERE id = ?;`
+        const sql = `UPDATE editoras SET nome = ?, cnpj = ? WHERE id = ?;`
         const [rows] = await pool.execute(sql, [nome, cnpj, id])
         return rows
     },

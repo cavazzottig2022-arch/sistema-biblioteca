@@ -1,7 +1,7 @@
 import editoraRepository from "../repositories/editoraRepository.js";
 import bcrypt from "bcrypt";
 
-const userService = {
+const editoraService = {
     recuperarEditora: async () => {
         try{
             const resultado = await editoraRepository.selecionar()

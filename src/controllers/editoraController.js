@@ -28,7 +28,7 @@ const editoraController = {
         try{
             const resultado = await editoraService.criarEditora(editora)
             res.status(201).json({
-                message: "Editora criado com sucesso"
+                message: "Editora criada com sucesso"
             });
         }
         catch(error){
@@ -45,7 +45,7 @@ const editoraController = {
             const {id} = req.params;
 
         try{
-            const resultado = await editoraService.deletarEditoras(id)
+            const resultado = await editoraService.deletarEditora(id)
             res.status(200).json({
                 message: "Editora deletada com sucesso"
             });
@@ -67,7 +67,7 @@ const editoraController = {
             const editora = new Editora(nome, cnpj, id)
 
         try{
-            const resultado = await editoraService.atualizarEditoras(editora)
+            const resultado = await editoraService.atualizarEditora(editora)
             res.status(200).json({
                 message: "Editora atualizada com sucesso"
             });
