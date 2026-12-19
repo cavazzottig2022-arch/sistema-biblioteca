@@ -5,6 +5,7 @@ import authRoutes from './routes/authRoutes.js';
 import editoraRoutes from './routes/editoraRoutes.js';
 import autorRoutes from './routes/autorRoutes.js';
 import authMiddleware from './middlewares/authMiddleware.js';
+import clienteRoutes from './routes/clienteRoutes.js';
 
 const port = process.env.SERVER_PORT;
 
@@ -17,6 +18,7 @@ app.use('/auth', authRoutes);
 app.use('/editora', editoraRoutes);
 app.use('/usuarios', userRoutes);
 app.use('/autores', autorRoutes);
+app.use('/clientes', clienteRoutes);
 
 app.listen(port, () => {
     console.log("Servidor rodando na porta " + port);
