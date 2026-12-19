@@ -29,6 +29,12 @@ CREATE TABLE usuarios (
     email VARCHAR(150) NOT NULL,
     senha VARCHAR(200) NOT NULL
 );
+CREATE TABLE clientes (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	cpf CHAR(15) NOT NULL,
+    nome VARCHAR(100) NOT NULL,
+    telefone VARCHAR(200) NOT NULL
+);
 CREATE TABLE emprestimos (
 	id INT PRIMARY KEY AUTO_INCREMENT,
     id_clientes INT,
@@ -39,9 +45,3 @@ CREATE TABLE emprestimos (
     FOREIGN KEY (id_livros) REFERENCES livros(id),
 	FOREIGN KEY (id_clientes) REFERENCES clientes(id)
 );    
-CREATE TABLE clientes (
-	id INT PRIMARY KEY AUTO_INCREMENT,
-	cpf CHAR(15) NOT NULL,
-    nome VARCHAR(100) NOT NULL,
-    telefone VARCHAR(200) NOT NULL
-);
