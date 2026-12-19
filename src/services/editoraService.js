@@ -1,5 +1,4 @@
 import editoraRepository from "../repositories/editoraRepository.js";
-import bcrypt from "bcrypt";
 
 const editoraService = {
     recuperarEditora: async () => {
