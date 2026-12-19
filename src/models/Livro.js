@@ -7,8 +7,8 @@ class Livro{
     #id_editora;
     #qt_disponivel;
 
-    constructor(titulo, ano_de_publicacao, isbn, id_autor,
-        id_editora, qt_disponivel, id = null ){
+    constructor(titulo, ano_de_publicacao, isbn, qt_disponivel, id_autor,
+        id_editora, id = null ){
         this.titulo = titulo;
         this.ano_de_publicacao = ano_de_publicacao;
         this.isbn = isbn;
@@ -55,3 +55,5 @@ class Livro{
         this.#qt_disponivel = newQtDisponivel;
     }
 }
+
+export default Livro
