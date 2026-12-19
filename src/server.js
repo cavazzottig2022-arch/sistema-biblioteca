@@ -6,6 +6,7 @@ import editoraRoutes from './routes/editoraRoutes.js';
 import autorRoutes from './routes/autorRoutes.js';
 import authMiddleware from './middlewares/authMiddleware.js';
 import clienteRoutes from './routes/clienteRoutes.js';
+import livroRoutes from './routes/livroRoutes.js';
 
 const port = process.env.SERVER_PORT;
 
@@ -14,6 +15,8 @@ const app = express();
 app.use(express.json());
 
 //Rotas
+app.use('/usuarios', userRoutes);
+app.use('/livros', livroRoutes);
 app.use('/auth', authRoutes);
 app.use('/editora', editoraRoutes);
 app.use('/usuarios', userRoutes);
